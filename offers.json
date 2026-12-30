@@ -1,0 +1,37 @@
+{
+  "enabled": false,
+  "sectionTitle": "Partner Offers",
+  "disclosure": "Partner Links: We may earn a referral commission when you apply, at no extra cost to you. Products are offered by respective regulated institutions.",
+  "offers": [
+    {
+      "id": "demat_offer_1",
+      "active": true,
+      "icon": "📈",
+      "badge": "ZERO AMC",
+      "title": "Open Free Demat Account",
+      "subtitle": "Start SIP & Mutual Funds online with paperless KYC",
+      "buttonText": "Open Now",
+      "url": "https://example.com/your-partner-demat-link"
+    },
+    {
+      "id": "savings_offer_1",
+      "active": true,
+      "icon": "🏦",
+      "badge": "ZERO BALANCE",
+      "title": "Digital Savings Account",
+      "subtitle": "Instant online account opening with high interest",
+      "buttonText": "Explore",
+      "url": "https://example.com/your-partner-savings-link"
+    },
+    {
+      "id": "card_offer_1",
+      "active": true,
+      "icon": "💳",
+      "badge": "REWARDS",
+      "title": "Compare Lifetime Free Credit Cards",
+      "subtitle": "Check cashback & reward cards from top banks",
+      "buttonText": "Check Offers",
+      "url": "https://example.com/your-partner-card-link"
+    }
+  ]
+}
